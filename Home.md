@@ -7,7 +7,7 @@ This tool is the Attack Surface Detector, a plugin for OWASP ZAP. This tool figu
 
 ### Quick Start
 
-1. Install Attack Surface Detector plugin in OWASP ZAP
+1. [Install Attack Surface Detector plugin in OWASP ZAP](https://github.com/secdec/attack-surface-detector-zap/wiki/Installation)
 2. Configure source code location in the options dialog
 3. Configure target url in the options dialog
 4. Import endpoints
