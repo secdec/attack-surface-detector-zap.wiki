@@ -1,5 +1,4 @@
 ## Attack Surface Detector Plugin Installation
-***
 ### Install OWASP ZAP
 1.	Download and install the latest build of OWASP ZAP from https://github.com/zaproxy/zaproxy/wiki/Downloads
 2.	Launch application.
