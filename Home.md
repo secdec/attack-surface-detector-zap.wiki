@@ -20,6 +20,6 @@ The Attack Surface Detector uses static code analyses to identify web app endpoi
 1. [Install Attack Surface Detector plugin in OWASP ZAP](https://github.com/secdec/attack-surface-detector-zap/wiki/Installation)
 2. [Configure source code location in the options dialog](https://github.com/secdec/attack-surface-detector-zap/wiki/Source-Code-Configuration)
 3. [Configure target URL in the options dialog](https://github.com/secdec/attack-surface-detector-zap/wiki/Target-URL-Configuration)
-4. Import endpoints
+4. [Import endpoints](https://github.com/secdec/attack-surface-detector-zap/wiki/Import-endpoints)
 
 
