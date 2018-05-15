@@ -9,6 +9,7 @@ In the header of the attack Surface Detector tab, select the *options* button, a
 [[resources/optionsDialogV2.png]]
 
 Select the *Browse* button and locate the source code you wish to analyze. (.zip or source code directory)
+<br>
 [[resources/chooserDirectory.png]] [[resources/chooserZip.png]]
 
 Selecting *submit* will save all configuration changes made in the options dialog.
