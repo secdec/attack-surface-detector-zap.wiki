@@ -1,3 +1,4 @@
+* [Home](https://github.com/secdec/attack-surface-detector-zap/wiki)
 * [Install Attack Surface Detector](https://github.com/secdec/attack-surface-detector-zap/wiki/Installation)
 * [Configure source code location](https://github.com/secdec/attack-surface-detector-zap/wiki/Source-Code-Configuration
 )
