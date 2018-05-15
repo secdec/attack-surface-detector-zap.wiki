@@ -16,9 +16,7 @@ http://localhost:8080/spring-mvc-showcase would be configured as follows
 
 Selecting *submit* will save all configuration changes made in the options dialog.
 
-The user is now ready to configure the target URL.
-
-
+The user is now ready to import endpoints
 
 ### Optional: Endpoints without Server
 If the user does not have the web application running on a server but still wishes to generate endpoints they simply need only to leave host/port blank. When the user selects "Import Endpoints from Source" a Dialog again asking for Target configuration will appear. Clicking submit while withholding Target URL information will generate the endpoints without making any server requests.
