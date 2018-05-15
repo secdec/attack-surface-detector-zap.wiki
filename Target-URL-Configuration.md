@@ -9,7 +9,7 @@ In the lower plugin pane, select the green plus icon and select *Attack Surface 
 In the header of the attack Surface Detector tab, select the *options* button, and a configuration popup will be shown.
 [[resources/optionsDialogV2.png]]
 
-Target URL configuration is seperated unto four distinct parts; Host, Port, Path(optional) and Use HTTPS. These are then combined to form the URL to which to attach the endpoints in order to form requests. 
+Target URL configuration is separated unto four distinct parts; Host, Port, Path(optional) and Use HTTPS. These are then combined to form the URL to which to attach the endpoints in order to form requests. 
 http://localhost:8080/spring-mvc-showcase would be configured as follows
 
 [[resources/targetConfigured.png]]
