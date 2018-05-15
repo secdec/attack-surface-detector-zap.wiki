@@ -1,6 +1,6 @@
 ## Configuring Source Code Location
 
-***
+
 ### Opening Attack Surface Detector Window
 In the lower plugin pane, select the green plus icon and select *Attack Surface Detector*
 [[resources/statusBar.png]]
@@ -18,7 +18,6 @@ Selecting *submit* will save all configuration changes made in the options dialo
 
 The user is now ready to configure the target URL.
 
-***
 
 
 ### Optional: Endpoints without Server
