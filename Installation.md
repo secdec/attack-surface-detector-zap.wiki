@@ -9,11 +9,5 @@
 6. Click Open (Note: The plugin file must be named attacksuracedetector-release-#.zap, where "#" is some number. This should be the default name when you download/grab the plugin.)
 7. Notice that selecting the green plus sign on the status bar now has an option for the Attack Surface Detector panel.
 
-### Building Attack Surface Detector
-1.  Install Maven. - https://maven.apache.org/install.html
-2. Clone Attack Surface Detector repository - https://github.com/secdec/attack-surface-detector-zap 
-3. Navigate to the Source Code Directory, open terminal and run the command `mvn clean package`
-4. The plugin will be located in the target folder named attacksurfacedetector-release-#.zap
-
 
 
