@@ -1,4 +1,4 @@
-## Configuring Source Code Location
+## Configuring Target URL
 
 
 ### Opening Attack Surface Detector Window
