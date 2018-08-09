@@ -14,8 +14,6 @@ http://localhost:8080/spring-mvc-showcase would be configured as follows
 
 [[resources/targetConfigured.png]]
 
-Selecting *submit* will save all configuration changes made in the options dialog.
-
 The user is now ready to import endpoints
 
 ### Optional: Endpoints without Server
