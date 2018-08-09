@@ -15,6 +15,6 @@ Results will be displayed in the Attack Surface Detector *"Results"* tab in the 
 
 
 ### Endpoint Details
-Double clicking an endpoint from the results rable will create a pop up that will show detailed information about the selected endpoint.
+Double clicking an endpoint from the results table will create a pop up that will show detailed information about the selected endpoint.
 
 [[resources/selectedEndpoint.png]]
