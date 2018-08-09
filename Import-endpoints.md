@@ -2,7 +2,7 @@
 
 
 ### Importing Endpoints
-Clicking “Import Endpoints from Source”  or “Import Endpoints from CLI JSON” from the Attack Surface Detector Tab. The Attack Surface Detector will begin analyzing the endpoints and making the appropriate requests
+Clicking “Import Endpoints from Source”  or “Import Endpoints from CLI JSON” from the Attack Surface Detector Tab. The Attack Surface Detector will begin analyzing the endpoints and making the appropriate requests<br>
 [[resources/importEndpointsButtons.png]]
 
 
