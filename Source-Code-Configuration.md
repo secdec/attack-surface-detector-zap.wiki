@@ -5,14 +5,12 @@ In the lower plugin pane, select the green plus icon and select *Attack Surface 
 [[resources/statusBar.png]]
 
 ### Opening Options Dialog
-In the header of the attack Surface Detector tab, select the *options* button, and a configuration popup will be shown.
+In the header of the attack Surface Detector tab, select the *Configuration* subtab, and the configuration tab will be shown.
 [[resources/optionsDialogV2.png]]
 
-Select the *Browse* button and locate the source code you wish to analyze. (.zip or source code directory)
+Select the *Browse* button and locate the source code you wish to analyze. (.zip | .war or source code directory)
 <br>
 [[resources/chooserDirectory.png]] [[resources/chooserZip.png]] [[resources/chooserWar.png]]
-
-Selecting *submit* will save all configuration changes made in the options dialog.
 
 The user is now ready to configure the target URL.
 
