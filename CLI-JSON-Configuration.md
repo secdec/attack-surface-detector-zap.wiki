@@ -17,7 +17,7 @@ The user is now ready to configure the target URL.
 
 
 
-### Optional: Configure Comparison cLI JSON
+### Optional: Configure Comparison CLI JSON
 A user may wish to point at a previous version of the same endpoint JSON file in the *Comparison JSON* field. If this feature is used, the generated endpoints will be compared, with have the differences displayed in the *endpoints table*.
 
 [[resources/comparisonJSON.png]]
