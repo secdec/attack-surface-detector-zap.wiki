@@ -6,3 +6,6 @@
 )
 * [Configure target URL](https://github.com/secdec/attack-surface-detector-zap/wiki/Target-URL-Configuration)
 * [Import endpoints](https://github.com/secdec/attack-surface-detector-zap/wiki/Import-endpoints)
+* [Difference Generator](https://github.com/secdec/attack-surface-detector-zap/wiki/Difference-Generator)
+
+
