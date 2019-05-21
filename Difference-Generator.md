@@ -6,7 +6,7 @@ The Attack Surface Difference Generator is a feature built into the OWASP ZAP pl
 
 
 ## Configuration
-To configure the Difference Generator you would follow the standard Attack Surface Detector configuration steps but would also select a comparison code base or JSON endpoint output in the options tab
+To configure the Difference Generator you would follow the standard Attack Surface Detector configuration steps but would also select a comparison code base or JSON endpoint output in the Configuration tab
 
 [[resources/DiffGenConfiguration.png]]
 
