@@ -12,7 +12,7 @@ To configure the Difference Generator you would follow the steps you would norma
 
 
 ## Viewing Results
-Results will be displayed in *the Attack Surface Detector main tab* in the endpoints table, and the *ZAP Site Map.* 
+Results will be displayed in *the Attack Surface Detector Results tab* in the endpoints table, and the *ZAP Site Map.* 
 
 ### Endpoints Table
 Endpoints in the table will be marked as new or modified in the right most column. Double clicking any of these endpoints will display the endpoint details below and will show the parameter/endpoint differences. 
